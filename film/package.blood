@@ -1,0 +1,5 @@
+/// `film`: a night at the tennis that turns to morning, in one take. 36,000 lights play every part.
+Package {
+    name: "film"
+    ffi: Ffi { symbols: ["film_*", "blood_alloc", "blood_free"] }
+}
