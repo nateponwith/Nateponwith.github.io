@@ -60,7 +60,7 @@
     connectedCallback() {
       if (this.shadowRoot) return;
       this.attachShadow({ mode: 'open' }).append(h('style', { textContent: CSS }), (this.box = h('div', { 'aria-live': 'polite' })));
-      this.s = { tab: 'classes', who: 'all', minutes: 60, open: null, contact: { player: '', phone: '', email: '' } };
+      this.s = { tab: this.getAttribute('tab') ?? 'classes', who: 'all', minutes: 60, open: null, contact: { player: '', phone: '', email: '' } };
       this.load();
       // Left open for a while: fresh spots when they come back, unless they're filling in the form.
       document.addEventListener('visibilitychange', () => { if (!document.hidden && !this.s.open && !this.s.sending) this.load(true); });

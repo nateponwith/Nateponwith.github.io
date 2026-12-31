@@ -1,0 +1,76 @@
+@font-face{font-family:'Big Shoulders Display';font-weight:700 900;font-display:swap;src:url(fonts/big-shoulders-display.woff2) format('woff2')}
+@font-face{font-family:'Instrument Sans';font-weight:400 700;font-display:swap;src:url(fonts/instrument-sans.woff2) format('woff2')}
+:root{--navy:#001a33;--blue:#003366;--gold:#f5c518;--soft:#4b5a6b;--line:#d9dfe6;--edge:clamp(20px,5vw,72px)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:20px}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:#fff;color:var(--navy);font:400 18px/1.6 'Instrument Sans',system-ui,sans-serif}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0}
+h1,h2{font-family:'Big Shoulders Display',Impact,sans-serif;font-weight:800;line-height:1.02;color:var(--blue);text-wrap:balance}
+h1{font-size:clamp(46px,5.4vw,80px)}
+h2{font-size:clamp(38px,4vw,56px)}
+h3{font-size:21px;line-height:1.3}
+a{color:inherit;text-underline-offset:.2em}
+img{display:block;width:100%;height:auto}
+:focus-visible{outline:3px solid #3d8bff;outline-offset:3px}
+.skip{position:absolute;left:12px;top:-80px;background:var(--gold);padding:12px 16px}
+.skip:focus{top:12px}
+.go{display:inline-block;background:var(--gold);color:var(--navy);font-weight:700;text-decoration:none;border-radius:6px;padding:14px 24px}
+header .go{padding:9px 18px}
+.go:hover{background:#ffdb57}
+
+header,section,footer{max-width:1320px;margin:auto;padding-inline:var(--edge)}
+header{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-block:16px}
+header img{width:72px}
+nav{display:flex;align-items:center;gap:clamp(16px,2.6vw,34px);font-weight:500}
+nav a:not(.go){text-decoration:none;padding:8px 0}
+nav a:not(.go):hover{text-decoration:underline}
+section{padding-block:clamp(44px,6vw,88px)}
+
+.top{position:relative;background:var(--navy);color:#fff;overflow:hidden}
+.top header,.hello{position:relative}
+.him{position:absolute;right:0;top:104px;width:56%;height:calc(100% - 104px);object-fit:cover;object-position:42% 0;mask-image:linear-gradient(90deg,transparent,#000 34%)}
+.hello{min-height:min(720px,82vh);display:grid;gap:26px;align-content:end;justify-items:start;padding-block:40px clamp(44px,6vw,80px)}
+.hello h1{font-weight:900;font-size:clamp(66px,min(10.4vw,16vh),168px);line-height:.88;text-transform:uppercase;color:var(--gold);max-width:4.2em}
+.hello h1 span{display:block;white-space:nowrap;color:#fff;font-size:.62em;line-height:1;margin-top:.14em}
+.hello p{font-size:clamp(18px,1.6vw,22px);line-height:1.5;max-width:23em}
+.hello .go{font-size:20px;padding:17px 32px}
+.wins{background:var(--gold)}
+.wins dl{max-width:1320px;margin:auto;padding:26px var(--edge);display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:20px 32px}
+.wins dt{font:900 clamp(52px,6vw,88px)/.95 'Big Shoulders Display',Impact,sans-serif}
+.wins dd{font-weight:600}
+
+.book{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,5vw,72px);align-items:start}
+.book>div:first-child{display:grid;gap:20px}
+.kinds{list-style:none;padding:0}
+.kinds li{border-top:1px solid var(--line);padding:16px 0}
+.times{max-height:min(760px,86vh);overflow:auto;border:1px solid var(--line);border-radius:8px;padding:clamp(16px,2.4vw,28px)}
+aat-booking{font-family:inherit}
+
+.story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start}
+.story>div{display:grid;gap:20px}
+.pics{display:grid;gap:28px}
+figcaption{color:var(--soft);font-size:16px;margin-top:8px}
+figure img{border-radius:6px}
+
+.more .wall{columns:3 280px;column-gap:24px;margin-top:28px}
+.wall figure{break-inside:avoid;margin-bottom:26px}
+.watch{margin-top:20px;padding-left:1.1em}
+.watch li{margin-bottom:6px}
+.more h3{margin-top:20px}
+
+.contact{display:grid;gap:16px}
+.contact .mail{font-size:clamp(20px,2.4vw,30px);font-weight:600;overflow-wrap:anywhere}
+footer{padding-block:28px;color:var(--soft);font-size:16px}
+
+@media (max-width:800px){
+  body{font-size:17px}
+  header img{width:58px}
+  .book,.story{grid-template-columns:minmax(0,1fr)}
+  nav a[href="#contact"]{display:none}
+  .him{top:90px;width:100%;height:auto;aspect-ratio:1;object-position:46% 0;mask-image:linear-gradient(#000 45%,transparent)}
+  .hello{min-height:0;padding-top:min(56vw,300px);gap:18px}
+  .wins dl{grid-template-columns:1fr 1fr;justify-content:stretch}
+  .times{max-height:72vh}
+  .more .wall{columns:2;column-gap:12px}
+}
